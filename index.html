@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karan Chavhan - Resume &amp; Bio-data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Header & Navigation -->
+  <header class="top-banner">
+    <div class="banner-inner">
+      <div class="site-title">
+        <h1>Karan Chavhan</h1>
+        <p>B.E. Computer Science &amp; Engineering &bull; 5th Semester (VTU)</p>
+      </div>
+      <nav aria-label="Main Navigation">
+        <button type="button" class="nav-tab active" data-tab="view-home" onclick="switchTab('view-home', this)">Home</button>
+        <button type="button" class="nav-tab" data-tab="view-resume" onclick="switchTab('view-resume', this)">Resume</button>
+        <button type="button" class="nav-tab" data-tab="view-biodata" onclick="switchTab('view-biodata', this)">Bio-data</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Two-Column Layout -->
+  <div class="page-wrapper">
+
+    <!-- Persistent Left Profile Sidebar -->
+    <aside class="sidebar">
+      <div class="monogram">KC</div>
+      <h2 class="sidebar-name">Karan B Chavhan</h2>
+      <p class="sidebar-role">CSE Undergraduate, JCET Hubballi</p>
+
+      <ul class="side-list">
+        <li>
+          <span class="side-label">University</span>
+          <span class="side-val">VTU, Belagavi (2022 Scheme)</span>
+        </li>
+        <li>
+          <span class="side-label">Location</span>
+          <span class="side-val">Dharwad, Karnataka</span>
+        </li>
+        <li>
+          <span class="side-label">Email</span>
+          <span class="side-val"><a href="mailto:karanbchavhan782964@gmail.com">karanbchavhan782964@gmail.com</a></span>
+        </li>
+        <li>
+          <span class="side-label">Phone</span>
+          <span class="side-val">9999999999</span>
+        </li>
+        <li>
+          <span class="side-label">GitHub</span>
+          <span class="side-val"><a href="https://github.com/karanchavhan1290" target="_blank">github.com/karanchavhan1290</a></span>
+        </li>
+      </ul>
+
+      <button type="button" class="btn print-btn" onclick="printPage()">Print / Save as PDF</button>
+    </aside>
+
+    <!-- Right Dynamic Content -->
+    <main>
+
+      <!-- 1. HOME VIEW -->
+      <div id="view-home" class="view-section active">
+        <section class="card">
+          <h2>About Me</h2>
+          <p>
+            Hello, I am <strong>Karan Chavhan</strong>, a third-year Computer Science and Engineering
+            student at Jain College of Engineering and Technology, Hubballi. I am building my foundation
+            in Core Java, Web Technologies, Python Data Analysis, and Database Management Systems, and
+            I am actively preparing for software development internships.
+          </p>
+
+          <div class="highlights">
+            <div class="highlight-box">
+              <strong>5th Semester</strong>
+              <span>B.E. in CSE under VTU 2022 Scheme</span>
+            </div>
+            <div class="highlight-box">
+              <strong>Mini-Project</strong>
+              <span>Building AgriChain AI with React &amp; Supabase</span>
+            </div>
+            <div class="highlight-box">
+              <strong>Hackathons</strong>
+              <span>Navonmesh 2026 &amp; HACKARENA 2K26</span>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <button type="button" class="btn" onclick="openTabById('view-resume')">Open Full Resume</button>
+            <button type="button" class="btn btn-light" onclick="openTabById('view-biodata')">Open Bio-data</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Send a Message</h2>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="Name" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Email Address</label>
+              <input type="email" id="sender-email" name="Email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group full">
+              <label for="sender-msg">Message</label>
+              <textarea id="sender-msg" name="Message" rows="3" placeholder="Write a short message..." required></textarea>
+            </div>
+            <div class="form-group full">
+              <button type="submit" class="btn" style="width: fit-content;">Send Message</button>
+              <p id="formStatus" class="form-status"></p>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <!-- 2. RESUME VIEW -->
+      <div id="view-resume" class="view-section">
+        <section class="card">
+          <h2>Career Objective</h2>
+          <p>
+            To obtain a software development internship where I can apply my knowledge of Java,
+            web development, and database systems to solve practical problems while learning from
+            experienced engineering teams.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Educational Qualification</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Board / Univ.</th>
+                <th>Year</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>B.E. (CSE)</strong></td>
+                <td>Jain College of Engineering &amp; Technology, Hubballi</td>
+                <td>VTU</td>
+                <td>2024 – 2028</td>
+                <td>5th Sem (Pursuing)</td>
+              </tr>
+              <tr>
+                <td><strong>PUC (12th)</strong></td>
+                <td>Pre-University College</td>
+                <td>Karnataka PU Board</td>
+                <td>2024</td>
+                <td>70%</td>
+              </tr>
+              <tr>
+                <td><strong>SSLC (10th)</strong></td>
+                <td>High School</td>
+                <td>KSEEB</td>
+                <td>2022</td>
+                <td>80%</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card">
+          <h2>Technical Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-row">
+              <div class="skill-head"><span>HTML5 &amp; CSS3</span><span>85%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-head"><span>Core Java</span><span>75%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-head"><span>Python &amp; Data Analysis</span><span>75%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-head"><span>JavaScript &amp; React</span><span>70%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="width: 70%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-head"><span>SQL / DBMS &amp; Supabase</span><span>75%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-head"><span>Git, GitHub &amp; VS Code</span><span>80%</span></div>
+              <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Academic Projects</h2>
+          <details class="project-item" open>
+            <summary>1. AgriChain AI — 5th Semester Mini-Project</summary>
+            <div class="project-body">
+              A web platform built with a 4-member team for agricultural cold-chain logistics,
+              crop shelf-life estimation, and tracking Karnataka APMC market prices without
+              requiring physical IoT hardware.
+              <div class="project-meta"><strong>Tech Stack:</strong> React, Vite, Tailwind CSS, Recharts, Supabase</div>
+            </div>
+          </details>
+
+          <details class="project-item">
+            <summary>2. Exploratory Data Analysis Project (BAI515E)</summary>
+            <div class="project-body">
+              A structured Python data cleaning, statistical summary, and visualization project
+              developed as part of the 5th-semester VTU Exploratory Data Analysis course.
+              <div class="project-meta"><strong>Tech Stack:</strong> Python, Pandas, Matplotlib</div>
+            </div>
+          </details>
+        </section>
+
+        <section class="card">
+          <h2>Hackathons &amp; Co-Curricular Timeline</h2>
+          <ul class="timeline">
+            <li>
+              <div class="timeline-date">March 2026</div>
+              <div class="timeline-title">HACKARENA 2K26 &amp; Hack2Future 2.0</div>
+              <div class="timeline-desc">Participated in the inter-college hackathon at JCET Hubballi and submitted a Round 1 proposal for IIIT Dharwad's Hack2Future 2.0.</div>
+            </li>
+            <li>
+              <div class="timeline-date">February 2026</div>
+              <div class="timeline-title">Navonmesh 2026 National Hackathon — IMCC, Pune</div>
+              <div class="timeline-desc">Competed as part of Team DreamAlpha in a 24-hour national-level software hackathon.</div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- 3. BIO-DATA VIEW -->
+      <div id="view-biodata" class="view-section">
+        <section class="card">
+          <h2>Personal Bio-data</h2>
+          <table class="bio-table">
+            <tbody>
+              <tr>
+                <th>Full Name</th>
+                <td>Karan B Chavhan</td>
+              </tr>
+              <tr>
+                <th>Date of Birth</th>
+                <td>21/01/2006</td>
+              </tr>
+              <tr>
+                <th>Gender</th>
+                <td>Male</td>
+              </tr>
+              <tr>
+                <th>Nationality</th>
+                <td>Indian</td>
+              </tr>
+              <tr>
+                <th>Languages Known</th>
+                <td>English, Kannada, Hindi</td>
+              </tr>
+              <tr>
+                <th>Permanent Address</th>
+                <td>Dharwad, Karnataka</td>
+              </tr>
+              <tr>
+                <th>Email Address</th>
+                <td>karanbchavhan782964@gmail.com</td>
+              </tr>
+              <tr>
+                <th>Phone Number</th>
+                <td>9999999999</td>
+              </tr>
+              <tr>
+                <th>Hobbies &amp; Interests</th>
+                <td>Programming, Fitness, Cinema, Football</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card">
+          <h2>Declaration</h2>
+          <p>
+            I hereby declare that all the information furnished above is true and accurate to the
+            best of my knowledge and belief.
+          </p>
+          <div class="decl-footer">
+            <div>
+              <p><strong>Place:</strong> Dharwad</p>
+              <p><strong>Date:</strong> 23/11/2026</p>
+            </div>
+            <div class="signature">
+              <p><strong>Signature</strong></p>
+              <p style="margin-top: 8px;">Karan B Chavhan</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <footer>
+    &copy; <span id="currentYear">2026</span> Karan Chavhan &bull; Web Technology Assignment 1 (VTU)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
